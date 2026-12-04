@@ -31,18 +31,20 @@ const CHAR_W = 9.6; // Consolas at 16px with the 109% size-adjust below
 
 function cardLines() {
   return [
-    ["Role", "Frontend Engineer Intern @ Foodeva"],
-    ["Education", "CSE, BRAC University"],
+    ["Role", "Software Engineer · Open to SWE / ML roles"],
+    ["Previously", "Frontend Engineer Intern @ Foodeva"],
+    ["Education", "BSc CSE, BRAC University (CGPA 3.79)"],
     ["Location", "Dhaka, Bangladesh"],
     [],
     ["Languages.Programming", "TypeScript, JavaScript, Python"],
     ["Languages.Query", "SQL, Prisma, Mongoose"],
     ["Languages.Real", "English, Bangla"],
     [],
-    ["Frontend", "React, Next.js, Tailwind"],
-    ["Backend", "Node.js, Express, Zod, Stripe"],
+    ["Frontend", "React, Next.js, TanStack Query, Tailwind"],
+    ["Backend", "Node.js, Express, Prisma, Redis, Zod, Stripe"],
     ["Databases", "PostgreSQL, MongoDB, MySQL"],
     ["Mobile", "React Native (Expo), NativeWind"],
+    ["ML", "Python, NumPy, pandas, scikit-learn"],
     [],
     ["Hobbies", "Walking, Listening to podcasts"],
     null,
@@ -72,6 +74,7 @@ function renderSvg(theme) {
     if (k === undefined) return `<tspan x="${X}" y="${y}" class="d">. </tspan>`;
     if (k === "title") return `<tspan x="${X}" y="${y}" class="k">${xml(v)}</tspan><tspan class="d">${rule(v)}</tspan>`;
     if (k === "section") return `<tspan x="${X}" y="${y}">- ${xml(v)}</tspan><tspan class="d">${rule("- " + v)}</tspan>`;
+    assert.ok(k.length + v.length <= WIDTH - 6, `line too long: ${k}`);
     const dots = ".".repeat(Math.max(1, WIDTH - k.length - v.length - 5));
     return `<tspan x="${X}" y="${y}" class="d">. </tspan>${keys(k)}:<tspan class="d"> ${dots} </tspan><tspan class="v">${xml(v)}</tspan>`;
   });

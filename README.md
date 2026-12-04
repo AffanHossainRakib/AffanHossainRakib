@@ -1,7 +1,7 @@
 <a target="_blank" href="https://itsaffan.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark_mode.svg" />
-    <img src="./assets/light_mode.svg" alt="affan@itsaffan.com: Frontend Engineer Intern @ Foodeva · CSE, BRAC University · Dhaka, Bangladesh · TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, React Native" />
+    <img src="./assets/light_mode.svg" alt="affan@itsaffan.com: Software Engineer · Open to SWE / ML roles · Previously Frontend Engineer Intern @ Foodeva · BSc CSE, BRAC University (CGPA 3.79) · Dhaka, Bangladesh · TypeScript, React, Next.js, TanStack Query, Node.js, Express, Prisma, Redis, PostgreSQL, MongoDB, React Native, Python, NumPy, pandas, scikit-learn" />
   </picture>
 </a>
 
@@ -11,3 +11,10 @@
   <a href="mailto:affanhossainrakib@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzInIHk9JzQnIHdpZHRoPScyMCcgaGVpZ2h0PScxNicgcng9JzInLz48cGF0aCBkPSdNMjIgNmwtMTAgN0wyIDYnLz48L3N2Zz4%3D&logoColor=white" alt="Email" /></a>
   <a target="_blank" href="https://drive.google.com/file/d/1GNZcC3blQbh9JotqALV1dYW99nE6qvJu/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-2EA043?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxwYXRoIGQ9J00xNCAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOHonLz48cGF0aCBkPSdNMTQgMnY2aDZNMTYgMTNIOE0xNiAxN0g4TTEwIDlIOCcvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Resume" /></a>
 </p>
+
+### Projects
+
+- **Kothay Khelbo** ([Live](https://kothaykhelbo.itsaffan.com/) · [Frontend](https://github.com/AffanHossainRakib/kothay-khelbo) · [Backend](https://github.com/AffanHossainRakib/kothay-khelbo-server)): turf booking marketplace with 75 REST endpoints, JWT, 3-role RBAC and Redis caching, passing 701 automated checks
+- **Rentora** ([Live](https://rentora.itsaffan.com/) · [Frontend](https://github.com/AffanHossainRakib/Rentora-Web) · [Backend](https://github.com/AffanHossainRakib/Rentora)): rental marketplace with 27 secured REST endpoints, Stripe Checkout, and 100 in all four desktop Lighthouse categories
+- **The Study Sync** ([Live](https://thestudysync.vercel.app/) · [Code](https://github.com/AffanHossainRakib/the-study-sync)): study planner that auto-imports YouTube videos and playlists through the YouTube Data API v3
+- **AssetVerse** ([Live](https://asset-verse-new.vercel.app/) · [Frontend](https://github.com/AffanHossainRakib/asset-verse) · [Backend](https://github.com/AffanHossainRakib/asset-verse-server)): asset management platform with Stripe subscriptions, role-based access, and Recharts dashboards
